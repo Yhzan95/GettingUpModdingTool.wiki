@@ -7,7 +7,6 @@
 
 ## Download options
 Two Windows builds are available:
-
 ### `win-x64`
 Smaller download.
 Requires the **.NET 8 Desktop Runtime** to be installed.
