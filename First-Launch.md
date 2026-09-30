@@ -1,10 +1,8 @@
 # First Launch
-
 When the application starts, it detects the Steam game installation and builds a resource index.
 
 ## Language selection
 Getting Up Modding Tool supports multiple interface languages.
-
 Available languages:
 - 🇬🇧 English
 - 🇫🇷 Français
@@ -17,7 +15,7 @@ To change the interface language:
 3. Choose your preferred language.
 The interface updates to the selected language.
 
-> **Note**
+> **Note :**
 > The selected language is saved and reused the next time you launch the application.
 
 ## Resource index
@@ -42,7 +40,6 @@ The index allows the application to search resources by:
 
 ## If the game is not detected
 For more information, see:
-
 - [Installation](Installation)
 - [Common Issues](Common-Issues)
 
