@@ -1,4 +1,4 @@
-# Animation Preview
+# Animation Preview (Experimental)
 
 Getting Up Modding Tool can read BNM skeletal animation files and preview supported animations.
 
