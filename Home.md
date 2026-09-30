@@ -1,5 +1,6 @@
 # Getting Up Modding Tool
 <img src="src/GettingUpModTool/Resources/AppIconSource.png" width="96" alt="Getting Up Mod Tool icon">
+
 Getting Up Modding Tool is an unofficial community tool for exploring and exporting resources from *Marc Ecko's Getting Up: Contents Under Pressure*.
 > [!NOTE]
 > This is an unofficial community project and is not affiliated with or endorsed by the game's publisher, developer or rights holders.
