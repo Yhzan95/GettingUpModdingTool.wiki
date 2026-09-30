@@ -3,8 +3,10 @@
 The Getting Up Modding Tool interface is organized around browsing game resources, previewing assets and accessing technical tools.
 
 The screenshot below highlights the main areas of the application.
-<img width="1716" height="916" alt="Overview1" src="https://github.com/user-attachments/assets/dc91304e-c8ab-48da-8c5b-ceca4203be34" />
-ls
+<img
+  src="https://github.com/user-attachments/assets/dc91304e-c8ab-48da-8c5b-ceca4203be34"
+  alt="Getting Up Modding Tool interface overview"
+/>
 
 ## 1. Navigation panel
 The navigation panel gives access to the main sections of the application:
