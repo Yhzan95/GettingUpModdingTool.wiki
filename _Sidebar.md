@@ -13,7 +13,7 @@
 - [Object Browser](Object-Browser)
 - [Texture Browser](Texture-Browser)
 - [3D Viewer](3D-Viewer)
-- [Animation Preview(Experimental)](Animation-Preview)
+- [Animation Preview (Experimental)](Animation-Preview)
 
 ### Exporting
 - [Export Overview](Export-Overview)
