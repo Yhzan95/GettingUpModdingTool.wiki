@@ -34,5 +34,7 @@ If it cannot find the game:
 3. Click **Browse…**
 4. Select the Getting Up game folder.
 
+<img width="1280" height="683" alt="Overview" src="https://github.com/user-attachments/assets/0cb9b5de-5247-4c2e-8a81-3e7e21b79f6f" />
+
 ## Next Step
 Continue with [First Launch](First-Launch).
