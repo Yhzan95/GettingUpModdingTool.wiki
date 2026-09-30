@@ -11,7 +11,7 @@ Optional:
 
 ## Clone the repository
 ```powershell
-git clone https://github.com/Yhzan95/GettingUpModdingTool.git
+git clone https://github.com/YourName/GettingUpModdingTool.git
 cd GettingUpModdingTool
 ```
 
