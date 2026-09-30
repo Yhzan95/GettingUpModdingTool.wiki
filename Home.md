@@ -1,9 +1,12 @@
 <div align="center">
-# Getting Up Modding Tool
-  <img src="https://github.com/user-attachments/assets/884e632a-0bb9-43b8-a685-23ab2870e15b" width="96" alt="Getting Up Mod Tool icon">
+<img src="https://github.com/user-attachments/assets/884e632a-0bb9-43b8-a685-23ab2870e15b" width="96" alt="Getting Up Mod Tool icon">
+<h1>Getting Up Modding Tool</h1>
+<p>
+  An unofficial community tool for exploring and exporting resources from
+  <i>Marc Ecko's Getting Up: Contents Under Pressure</i>.
+</p>
 </div>
 
-Getting Up Modding Tool is an unofficial community tool for exploring and exporting resources from *Marc Ecko's Getting Up: Contents Under Pressure*.
 > [!NOTE]
 > This is an unofficial community project and is not affiliated with or endorsed by the game's publisher, developer or rights holders.
 >
