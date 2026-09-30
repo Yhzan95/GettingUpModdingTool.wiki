@@ -4,7 +4,7 @@ The Resource Library is the general-purpose browser for Getting Up game resource
 It provides a searchable index of files detected from the game installation.
 
 <img
-  src="[IMAGE_URL](https://github.com/user-attachments/assets/f551e680-bc52-4433-b7cc-8a51e444fec9)"
+  src="https://github.com/user-attachments/assets/f551e680-bc52-4433-b7cc-8a51e444fec9"
   alt="Resource Library"
   width="1400"
 />
