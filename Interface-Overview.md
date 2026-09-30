@@ -67,8 +67,7 @@ The Recently Opened section displays assets opened during the current session.
 
 This makes it easier to return to files you were previously inspecting.
 
-> **Note**
-> This list is related to the current session.
+> **Note:** This list is related to the current session.
 
 ## 7. Status bar
 The status bar at the bottom of the window displays information about the resource library.
@@ -115,8 +114,7 @@ See [Texture Browser](Texture-Browser).
 ### Animations
 Browse BNM skeletal animations and inspect compatible meshes.
 
-> **Experimental**
-> Animation preview is still under development and may not reproduce the full in-game animation system.
+> **Experimental:** Animation preview is still under development and may not reproduce the full in-game animation system.
 
 See [Animation Preview](Animation-Preview).
 
