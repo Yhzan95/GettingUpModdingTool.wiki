@@ -8,11 +8,11 @@
 ## Download options
 Two Windows builds are available:
 
-### 1) win-x64
+### - win-x64
 Smaller download.
 Requires the **.NET 8 Desktop Runtime** to be installed.
 
-### 2) win-x64-self-contained
+### - win-x64-self-contained
 Larger download.
 Includes the required runtime and can run without installing .NET separately.
 
@@ -21,7 +21,7 @@ Includes the required runtime and can run without installing .NET separately.
 2. Extract it to a folder of your choice.
 3. Run `GettingUpModTool.exe`.
 
-> **Note**
+> **Note :**
 > The application does not need to be installed inside the game directory.
 
 ## Game detection
