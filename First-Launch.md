@@ -6,10 +6,10 @@ When the application starts, it detects the Steam game installation and builds a
 Getting Up Modding Tool supports multiple interface languages.
 
 Available languages:
-- English
-- French
-- Russian
-- Spanish
+- 🇬🇧 English
+- 🇫🇷 Français
+- 🇷🇺 Русский
+- 🇪🇸 Español
 
 To change the interface language:
 1. Look at the **top-right corner** of the application window.
